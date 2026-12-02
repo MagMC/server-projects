@@ -53,8 +53,9 @@ services:
       # One "session|workdir|start command" per line; each gets its own panel.
       TMUX_SOCKET: /host/root/tmp/tmux-1000/default
       CLAUDE_SESSIONS: |
-        claude|/home/mag/plague|claude rc
+        plague|/home/mag/plague|claude remote-control --spawn=same-dir
         job-search|/home/mag/job-search|claude remote-control --spawn=same-dir
+        homeserver|/media/plex-drive|claude remote-control
       # Claude Code's transcripts: what the conversations run from each
       # session's workdir are doing (read-only, behind the token).
       CLAUDE_PROJECTS_DIR: /host/root/home/mag/.claude/projects
